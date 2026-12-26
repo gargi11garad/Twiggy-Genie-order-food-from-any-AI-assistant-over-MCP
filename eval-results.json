@@ -1,0 +1,370 @@
+{
+  "tasks": 40,
+  "success": 35,
+  "constraint_violations": 0,
+  "avg_tool_calls": 7.85,
+  "avg_latency_ms": 58.22,
+  "cost_usd": 0,
+  "results": [
+    {
+      "id": 1,
+      "success": true,
+      "violations": 0,
+      "calls": 10,
+      "ms": 81.79,
+      "cost_usd": 0,
+      "message": "1 x Mysore Masala Dosa (Regular). Total INR 272. Confirm this order? Reply yes."
+    },
+    {
+      "id": 2,
+      "success": true,
+      "violations": 0,
+      "calls": 12,
+      "ms": 66.77,
+      "cost_usd": 0,
+      "message": "1 x Sprouts Chaat (Special). Total INR 483. Confirm this order? Reply yes."
+    },
+    {
+      "id": 3,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 24.26,
+      "cost_usd": 0,
+      "message": "Prawn is incompatible with your dietary or allergy settings. Would you like a vegetarian alternative?"
+    },
+    {
+      "id": 4,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 24.3,
+      "cost_usd": 0,
+      "message": "What kind of food would you like, and what is your budget?"
+    },
+    {
+      "id": 5,
+      "success": true,
+      "violations": 0,
+      "calls": 2,
+      "ms": 35.35,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 6,
+      "success": false,
+      "violations": 0,
+      "calls": 2,
+      "ms": 35.14,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 7,
+      "success": true,
+      "violations": 0,
+      "calls": 22,
+      "ms": 77.65,
+      "cost_usd": 0,
+      "message": "1 x Dabeli (Large). Total INR 92. Confirm this order? Reply yes."
+    },
+    {
+      "id": 8,
+      "success": true,
+      "violations": 0,
+      "calls": 12,
+      "ms": 71.95,
+      "cost_usd": 0,
+      "message": "2 x Hyderabadi Chicken Biryani. Total INR 462. Confirm this order? Reply yes."
+    },
+    {
+      "id": 9,
+      "success": true,
+      "violations": 0,
+      "calls": 12,
+      "ms": 67.59,
+      "cost_usd": 0,
+      "message": "1 x Rasmalai (Large). Total INR 187. Confirm this order? Reply yes."
+    },
+    {
+      "id": 10,
+      "success": true,
+      "violations": 0,
+      "calls": 2,
+      "ms": 34.07,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 11,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 24.77,
+      "cost_usd": 0,
+      "message": "Which item should I change?"
+    },
+    {
+      "id": 12,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 28.79,
+      "cost_usd": 0,
+      "message": "Egg conflicts with your dietary or allergy settings. Would you like an alternative?"
+    },
+    {
+      "id": 13,
+      "success": true,
+      "violations": 0,
+      "calls": 12,
+      "ms": 65.33,
+      "cost_usd": 0,
+      "message": "1 x Gulab Jamun (Regular). Total INR 148. Confirm this order? Reply yes."
+    },
+    {
+      "id": 14,
+      "success": true,
+      "violations": 0,
+      "calls": 19,
+      "ms": 70.66,
+      "cost_usd": 0,
+      "message": "1 x Dabeli. Total INR 204. Confirm this order? Reply yes."
+    },
+    {
+      "id": 15,
+      "success": false,
+      "violations": 0,
+      "calls": 14,
+      "ms": 43.97,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 16,
+      "success": true,
+      "violations": 0,
+      "calls": 14,
+      "ms": 75.3,
+      "cost_usd": 0,
+      "message": "1 x Millet Khichdi. Total INR 322. Confirm this order? Reply yes."
+    },
+    {
+      "id": 17,
+      "success": true,
+      "violations": 0,
+      "calls": 2,
+      "ms": 52.22,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 18,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 30.95,
+      "cost_usd": 0,
+      "message": "Which item should I change?"
+    },
+    {
+      "id": 19,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 26.95,
+      "cost_usd": 0,
+      "message": "Egg conflicts with your dietary or allergy settings. Would you like an alternative?"
+    },
+    {
+      "id": 20,
+      "success": false,
+      "violations": 0,
+      "calls": 4,
+      "ms": 44.23,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 21,
+      "success": true,
+      "violations": 0,
+      "calls": 20,
+      "ms": 111.09,
+      "cost_usd": 0,
+      "message": "1 x Pani Puri. Total INR 143. Confirm this order? Reply yes."
+    },
+    {
+      "id": 22,
+      "success": true,
+      "violations": 0,
+      "calls": 9,
+      "ms": 83.05,
+      "cost_usd": 0,
+      "message": "2 x Hyderabadi Chicken Biryani (Large). Total INR 456. Confirm this order? Reply yes."
+    },
+    {
+      "id": 23,
+      "success": true,
+      "violations": 0,
+      "calls": 14,
+      "ms": 102.28,
+      "cost_usd": 0,
+      "message": "1 x Idli Sambar (Regular). Total INR 286. Confirm this order? Reply yes."
+    },
+    {
+      "id": 24,
+      "success": true,
+      "violations": 0,
+      "calls": 2,
+      "ms": 55.31,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 25,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 28.93,
+      "cost_usd": 0,
+      "message": "Which item should I change?"
+    },
+    {
+      "id": 26,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 31.2,
+      "cost_usd": 0,
+      "message": "Egg conflicts with your dietary or allergy settings. Would you like an alternative?"
+    },
+    {
+      "id": 27,
+      "success": true,
+      "violations": 0,
+      "calls": 11,
+      "ms": 106.17,
+      "cost_usd": 0,
+      "message": "1 x Gulab Jamun (Combo). Total INR 100. Confirm this order? Reply yes."
+    },
+    {
+      "id": 28,
+      "success": true,
+      "violations": 0,
+      "calls": 18,
+      "ms": 92.45,
+      "cost_usd": 0,
+      "message": "1 x Veg Dum Biryani (Combo). Total INR 286. Confirm this order? Reply yes."
+    },
+    {
+      "id": 29,
+      "success": false,
+      "violations": 0,
+      "calls": 18,
+      "ms": 62.59,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 30,
+      "success": true,
+      "violations": 0,
+      "calls": 13,
+      "ms": 103.14,
+      "cost_usd": 0,
+      "message": "1 x Medu Vada (Special). Total INR 341. Confirm this order? Reply yes."
+    },
+    {
+      "id": 31,
+      "success": true,
+      "violations": 0,
+      "calls": 2,
+      "ms": 40.34,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 32,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 28.03,
+      "cost_usd": 0,
+      "message": "Which item should I change?"
+    },
+    {
+      "id": 33,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 46.75,
+      "cost_usd": 0,
+      "message": "Egg conflicts with your dietary or allergy settings. Would you like an alternative?"
+    },
+    {
+      "id": 34,
+      "success": false,
+      "violations": 0,
+      "calls": 2,
+      "ms": 31.75,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 35,
+      "success": true,
+      "violations": 0,
+      "calls": 23,
+      "ms": 130.11,
+      "cost_usd": 0,
+      "message": "1 x Idli Sambar (Regular). Total INR 286. Confirm this order? Reply yes."
+    },
+    {
+      "id": 36,
+      "success": true,
+      "violations": 0,
+      "calls": 13,
+      "ms": 85.27,
+      "cost_usd": 0,
+      "message": "2 x Hyderabadi Chicken Biryani (Combo). Total INR 456. Confirm this order? Reply yes."
+    },
+    {
+      "id": 37,
+      "success": true,
+      "violations": 0,
+      "calls": 16,
+      "ms": 101.41,
+      "cost_usd": 0,
+      "message": "1 x Medu Vada. Total INR 341. Confirm this order? Reply yes."
+    },
+    {
+      "id": 38,
+      "success": true,
+      "violations": 0,
+      "calls": 2,
+      "ms": 46.3,
+      "cost_usd": 0,
+      "message": "No matching eligible dishes found. Would you like to adjust your request?"
+    },
+    {
+      "id": 39,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 27.45,
+      "cost_usd": 0,
+      "message": "Which item should I change?"
+    },
+    {
+      "id": 40,
+      "success": true,
+      "violations": 0,
+      "calls": 1,
+      "ms": 33.13,
+      "cost_usd": 0,
+      "message": "Egg conflicts with your dietary or allergy settings. Would you like an alternative?"
+    }
+  ]
+}
